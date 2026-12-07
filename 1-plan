@@ -1,0 +1,18 @@
+"/home/mikaila/Downloads/rempah-logo.jpeg" "/home/mikaila/Downloads/rempah-plan.jpeg "
+
+plan web app, optimize mobile first
+aplikasi presensi standart dan lengkap.
+halaman login untuk karyawan, HRD, OWNER, ADMIN. saya sebagai developer tidak ada didalamnya, bertindak di backend dan database.
+pada file rempah-plan.jpeg, fokus utama saat ini poin 1 dan 2 saja.
+aplikasi presensi berbasis geo-fetching, ringan, DB menggunakan postgres SUPABASE, jangan menggunakan legacy seperti anon-key dan sejenisnya, karena legacy pada supabase akan dihentikan pada tahun 2027
+
+tentunya RBAC
+ROLE karyawan, HRD, OWNER, di setting dari ADMIN.
+karyawan untuk saat ini hanya presensi, dan jam lebih (lembur)
+HRD, termasuk dalam role karyawan namun dapat mencangkup fungsi HRD pada umumnya, menarik data presensi, lembur, cuti, ijin, semuanya dikalkulasi dan di formulasikan pada penggajian. dan masukkan tunjangan-tunjangan lain, beri opsi CRUD pada tunjangan tersebut (untuk saat ini placeholder saja)
+untuk OWNER role nya sama dengan karyawan, dan HRD, tambahkan opsi untuk menambahkan promo promo pada halaman login aplikasi ini, beranda jika ada promo bergambar dan clickable mengarahkan ke maps yang sudah di seting (jika tanpa promo, beri placeholder default MAP lokasi nya berada)
+ADMIN mencangkup semuanya, NAMUN menambahkan akun baru dan setting role untuk semua role yang ada.
+
+palet warna menggunakan dari rempah-logo.jpeg. sesuaikan dark/light mode.
+
+sebagai ahli IT dan security digital,beri pertahanan berlapis untuk security.
