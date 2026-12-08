@@ -65,7 +65,7 @@ auto-confirm), lalu jalankan di SQL Editor:
 ```sql
 update public.profiles
 set role = 'ADMIN', is_active = true
-where email = 'admin@perusahaan.id';
+where email = 'admin@rempah.id';
 ```
 
 Masuk ke aplikasi, lalu:
